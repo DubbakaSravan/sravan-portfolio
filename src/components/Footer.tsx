@@ -16,7 +16,8 @@ export function Footer() {
       <div className="container-x flex flex-col gap-8 py-12 md:flex-row md:items-center md:justify-between">
         <div>
           <p className="font-display text-lg font-semibold text-fog-100">{profile.name}</p>
-          <p className="mt-1 text-sm text-fog-500">{profile.title} · Founder, <a href={venture.url} target="_blank" rel="noreferrer" className="hover:text-fog-100">{venture.name}</a></p>
+          <p className="mt-1 text-sm text-fog-500">.NET Full Stack Developer · Founder of <a href={venture.url} target="_blank" rel="noreferrer" className="hover:text-fog-100">{venture.name}</a></p>
+          <p className="mt-1 text-xs text-fog-500">Software Engineer in Hyderabad · From {profile.hometown}, Telangana</p>
           <p className="mt-2 text-sm text-fog-400">
             {profile.email && <a href={`mailto:${profile.email}`} className="hover:text-fog-100">{profile.email}</a>}
             {profile.mobile && <> · <a href={phoneHref()} className="hover:text-fog-100">{profile.mobile}</a></>}

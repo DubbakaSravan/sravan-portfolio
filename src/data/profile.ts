@@ -11,6 +11,7 @@ export const profile = {
   careerStart: "2023-05",
   currentCompany: "Kapil IT Solutions",
   location: "Hyderabad, Telangana, India",
+  hometown: "Thadikal, Karimnagar",
   headline: "Engineering Scalable Solutions. Building Intelligent Products.",
   philosophy: "Don't just write code. Engineer solutions that create impact.",
   focusAreas: ["Full Stack Development", "Backend Engineering", "Cloud & DevOps", "AI & Automation"],

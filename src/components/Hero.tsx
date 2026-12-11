@@ -52,7 +52,7 @@ function PortraitCard() {
         <div className="absolute inset-[-60%] animate-[spin_9s_linear_infinite] bg-[conic-gradient(from_0deg,transparent_0deg,#6f9cff_70deg,transparent_140deg,transparent_180deg,#34d399_250deg,transparent_320deg)] motion-reduce:animate-none" aria-hidden />
       <figure className="relative overflow-hidden rounded-[28px] bg-ink-900 p-2">
         <div className="relative overflow-hidden rounded-[22px] bg-[#d9dde3]">
-          <img src={profile.photo} alt="Portrait of Sravan Dubbaka" width={900} height={1198} fetchPriority="high" className="aspect-[4/5] w-full object-cover object-[50%_15%] transition duration-700 ease-out group-hover:scale-[1.03]" />
+          <img src={profile.photo} alt="Sravan Dubbaka — .NET Full Stack Developer and Software Engineer, Hyderabad" width={900} height={1198} fetchPriority="high" className="aspect-[4/5] w-full object-cover object-[50%_15%] transition duration-700 ease-out group-hover:scale-[1.03]" />
           <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-ink-950/95 via-ink-950/40 to-transparent" />
           <figcaption className="absolute inset-x-0 bottom-0 p-5">
             <p className="font-display text-xl font-semibold text-white">{profile.name}</p>
@@ -121,6 +121,7 @@ export function Hero() {
           </motion.div>
 
           <h1 className="mt-7 text-[2.3rem] font-semibold leading-[1.08] tracking-[-0.025em] sm:text-[3.4rem]">
+            <span className="sr-only">Sravan Dubbaka, .NET Full Stack Developer and Software Engineer — </span>
             <motion.span className="block" initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.08, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}>
               {first}.
             </motion.span>
@@ -130,7 +131,7 @@ export function Hero() {
           </h1>
 
           <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.32 }} className="mt-6 max-w-xl text-[16px] leading-relaxed text-fog-400">
-            I'm <span className="text-fog-100">Sravan Dubbaka</span> — a full-stack software engineer with {years} years building enterprise FinTech software at{" "}
+            I'm <span className="text-fog-100">Sravan Dubbaka</span> — a .NET full stack developer and software engineer in Hyderabad with {years} years building enterprise FinTech software at{" "}
             <span className="text-fog-100">{profile.currentCompany}</span>, and the founder of{" "}
             <a href={venture.url} target="_blank" rel="noreferrer" className="text-fog-100 underline decoration-accent/50 underline-offset-4 hover:decoration-accent">{venture.name}</a>, where we build AI-powered and enterprise
             software for growing businesses.

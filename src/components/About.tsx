@@ -17,7 +17,8 @@ export function About() {
         <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr]">
           <Reveal className="space-y-5 text-[15.5px] leading-[1.8] text-fog-400">
             <p>
-              I'm a Full-Stack Software Engineer at <span className="text-fog-100">Kapil IT Solutions</span>, where since May 2023 I've worked on{" "}
+              I'm a .NET Full Stack Developer and Software Engineer from {profile.hometown}, now working in Hyderabad at{" "}
+              <span className="text-fog-100">Kapil IT Solutions</span>, where since May 2023 I've worked on{" "}
               <span className="text-fog-100">FiNSTA</span>, an enterprise loan management platform for Non-Banking Financial Companies. I work across the stack —{" "}
               <span className="text-fog-100">.NET Core Web API microservices</span>, <span className="text-fog-100">Angular v18</span> front ends, <span className="text-fog-100">PostgreSQL</span> and{" "}
               <span className="text-fog-100">Azure</span> — on lending workflows from digital onboarding and loan origination to disbursement and collections.
